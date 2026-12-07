@@ -1,3 +1,5 @@
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/apitruora.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+
 ## Set Environmet
 
 `source .env`
